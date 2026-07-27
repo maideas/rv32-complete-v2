@@ -1,0 +1,35 @@
+
+RV32IMAC_Zicsr_Zifencei_Zba_Zbb_Zbs_Zicond configuration
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    RISC-V RV32 ISA Model                        │
+├─────────────────────────────────────────────────────────────────┤
+│  Core Extensions                                                │
+│  ├── RV32I      (40 instr)  - Base integer                      │
+│  ├── RV32M       (8 instr)  - Multiply/divide                   │
+│  ├── RV32A      (11 instr)  - Atomics                           │
+│  ├── RV32F      (26 instr)  - Single-precision float            │
+│  ├── RV32C      (27 instr)  - Compressed 16-bit                 │
+│  └── RV32FC      (4 instr)  - Compressed float                  │
+├─────────────────────────────────────────────────────────────────┤
+│  Standard Extensions                                            │
+│  ├── Zicsr       (6 instr)  - CSR access                        │
+│  └── Zifencei    (1 instr)  - Instruction fence                 │
+├─────────────────────────────────────────────────────────────────┤
+│  Bit Manipulation (Zb*)                                         │
+│  ├── Zba         (3 instr)  - Address generation                │
+│  ├── Zbb        (18 instr)  - Basic bit manipulation            │
+│  └── Zbs         (8 instr)  - Single-bit operations             │
+├─────────────────────────────────────────────────────────────────┤
+│  New Extensions                                                 │
+│  └── Zicond      (2 instr)  - Conditional operations            │
+└─────────────────────────────────────────────────────────────────┘
+
+Each extension includes:
+
+- Decoder with full instruction parsing
+- Executor with correct semantics
+- Encoder for generating machine code
+- Opcode Generator for fuzzing/testing
+- Comprehensive test suite
+
